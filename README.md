@@ -13,3 +13,8 @@ My solutions for Advent of Code 2026.
 - **The Vibe:** Modulo math flashbacks.
 - **Tech:** Modulo Arithmetic, Greedy
 - **Thoughts:** *Part 1 was simulation. Just mapping the colors and using math to force forward movement. Part 2 turned it into a greedy problem. Counted the frequencies and always picked whichever available color gave the max step distance from my current position.*
+
+### Day 3: Foggy Forest
+- **The Vibe:** Geometry strikes on Day 3?!
+- **Tech:** 2D Grid, Coordinate Rotation Math.
+- **Thoughts:** *Part 1 was an easy nested loop checking for squares. Then Part 2 threw tilted squares at me -.-! Collected all '#' coordinates, paired them up, and rotated by 90 degrees both sides to check if the other two corners existed on the grid. Divided by 4 at the end since every square gets counted once per side.*
