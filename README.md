@@ -18,3 +18,8 @@ My solutions for Advent of Code 2026.
 - **The Vibe:** Geometry strikes on Day 3?!
 - **Tech:** 2D Grid, Coordinate Rotation Math.
 - **Thoughts:** *Part 1 was an easy nested loop checking for squares. Then Part 2 threw tilted squares at me -.-! Collected all '#' coordinates, paired them up, and rotated by 90 degrees both sides to check if the other two corners existed on the grid. Divided by 4 at the end since every square gets counted once per side.*
+
+### Day 4: Perilous Pier
+- **The Vibe:** Easiest Part 2 ever xD.
+- **Tech:** String Matching, Modulo Indexing
+- **Thoughts:** *Brute-forced the smallest repeating period k by mapping characters into pattern[i % k] and ignoring '?' wildcards. For Part 2, I literally concatenated all the lines into one giant string instead of looping over them separately and reused the exact same function :D.*
