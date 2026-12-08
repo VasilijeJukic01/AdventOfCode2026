@@ -23,3 +23,8 @@ My solutions for Advent of Code 2026.
 - **The Vibe:** Easiest Part 2 ever xD.
 - **Tech:** String Matching, Modulo Indexing
 - **Thoughts:** *Brute-forced the smallest repeating period k by mapping characters into pattern[i % k] and ignoring '?' wildcards. For Part 2, I literally concatenated all the lines into one giant string instead of looping over them separately and reused the exact same function :D.*
+
+### Day 5: Broken Calculator
+- **The Vibe:** String manipulation simulator -.-
+- **Tech:** String Parsing, Backtracking -> BFS
+- **Thoughts:** *Parsing all the weird calculator buttons took most of the time. Part 1 was capped at 3 presses, so backtrack handled it easily. Part 2 opened up the state space up to 9999 with unlimited presses. I swapped recursion for a BFS. Ez.*
