@@ -33,3 +33,8 @@ My solutions for Advent of Code 2026.
 - **The Vibe:** WHY IS THIS A MATH AND SYMMETRY PROBLEM?! :'(((
 - **Tech:** BFS, Manhattan Coordinate Reconstruction, Dihedral Transformations???
 - **Thoughts:** *Part 1 was so okay. Find the 4 degree two corner nodes and run BFS from each. Part 2 completely destroyed me. I honestly had to rely on a ton of hints by AI just to get through it. Reconstructing the relative grid positions from two corner BFS distances was already brutal, and then I had to test all 8 flips and 90 degree rotations to align it with the reference coordinates. I could never have pulled that math out of thin air. My brain is completely fried.*
+
+### Day 7: Lava Flows
+- **The Vibe:** Brain officially fried. Only did first part...
+- **Tech:** String Parsing, DFS + Memoization.
+- **Thoughts:** *Still recovering from day 6, so I tapped out after getting the first star. Part 1 was a nice. I used DFS with memoization to solve it. Looked at part 2, saw giant X, and decided my brain needed a break more than the Elves needed their barrel.*
